@@ -1,0 +1,310 @@
+{
+  "_generated": "由 skill/bs-scanner/tools/build.py 从 references/jargon.md 生成，不要手改",
+  "scoring": {
+    "DENSITY_BASE": 0.5,
+    "DENSITY_SCALE": 20,
+    "AI_EXTRA_WEIGHT": 1.5,
+    "LOGIC_WEIGHT": 0.6,
+    "JARGON_WEIGHT": 0.4
+  },
+  "jargon": {
+    "cn": {
+      "L1": {
+        "weight": 1.1,
+        "label": "轻度",
+        "words": [
+          "迭代",
+          "响应",
+          "同步",
+          "复盘",
+          "落地",
+          "产出",
+          "路径",
+          "势能",
+          "场景",
+          "维度",
+          "复用",
+          "沉淀",
+          "心智",
+          "调性"
+        ]
+      },
+      "L2": {
+        "weight": 1.5,
+        "label": "中度",
+        "words": [
+          "赋能",
+          "闭环",
+          "抓手",
+          "颗粒度",
+          "对齐",
+          "打法",
+          "盘活",
+          "渗透",
+          "聚合",
+          "借力",
+          "痛点",
+          "蓝海",
+          "红海",
+          "存量",
+          "增量"
+        ]
+      },
+      "L3": {
+        "weight": 2.0,
+        "label": "重度",
+        "words": [
+          "底层逻辑",
+          "顶层设计",
+          "方法论",
+          "降维打击",
+          "认知升维",
+          "护城河",
+          "全链路",
+          "组合拳",
+          "闭环驱动",
+          "颗粒化对齐",
+          "生态闭环",
+          "垂直领域",
+          "深耕",
+          "赋能转型"
+        ]
+      }
+    },
+    "en": {
+      "L1": {
+        "weight": 1.1,
+        "label": "Mild",
+        "words": [
+          "iterate",
+          "pivot",
+          "leverage",
+          "deep dive",
+          "circle back",
+          "touch base",
+          "loop in",
+          "bandwidth",
+          "takeaway",
+          "deliverable",
+          "streamline",
+          "optimize",
+          "double-click",
+          "ping"
+        ]
+      },
+      "L2": {
+        "weight": 1.5,
+        "label": "Moderate",
+        "words": [
+          "synergy",
+          "alignment",
+          "ecosystem",
+          "scalable",
+          "disruptive",
+          "move the needle",
+          "low-hanging fruit",
+          "boil the ocean",
+          "ideate",
+          "uplevel",
+          "net-net",
+          "value-add",
+          "buy-in",
+          "pain point",
+          "table stakes"
+        ]
+      },
+      "L3": {
+        "weight": 2.0,
+        "label": "Severe",
+        "words": [
+          "paradigm shift",
+          "thought leadership",
+          "north star metric",
+          "cross-pollinate",
+          "blue-sky thinking",
+          "growth hacking mindset",
+          "game-changer",
+          "hyper-scale",
+          "mission-critical",
+          "bleeding edge",
+          "holistic approach",
+          "full-stack synergy",
+          "future-proof"
+        ]
+      }
+    }
+  },
+  "penalties": {
+    "cn": {
+      "timeInvasion": {
+        "emoji": "⏰",
+        "label": "时间侵占",
+        "penalty": 10,
+        "words": [
+          "节假日",
+          "过年",
+          "周末",
+          "加班",
+          "通宵",
+          "值班",
+          "凌晨"
+        ]
+      },
+      "punitiveControl": {
+        "emoji": "⚖️",
+        "label": "惩罚机制",
+        "penalty": 10,
+        "words": [
+          "绩效",
+          "考核",
+          "惩罚",
+          "末位淘汰",
+          "扣分",
+          "通报批评"
+        ]
+      },
+      "bureaucraticBusywork": {
+        "emoji": "📋",
+        "label": "形式主义",
+        "penalty": 10,
+        "words": [
+          "汇总",
+          "表格",
+          "填报",
+          "台账",
+          "打卡",
+          "截图"
+        ]
+      }
+    },
+    "en": {
+      "timeInvasion": {
+        "emoji": "⏰",
+        "label": "Time Invasion",
+        "penalty": 10,
+        "words": [
+          "weekend",
+          "overtime",
+          "after hours",
+          "on-call",
+          "crunch time",
+          "late night",
+          "24/7",
+          "always-on"
+        ]
+      },
+      "punitiveControl": {
+        "emoji": "⚖️",
+        "label": "Punitive Control",
+        "penalty": 10,
+        "words": [
+          "PIP",
+          "performance review",
+          "stack ranking",
+          "KPI",
+          "written warning",
+          "probation",
+          "termination"
+        ]
+      },
+      "bureaucraticBusywork": {
+        "emoji": "📋",
+        "label": "Bureaucratic Busywork",
+        "penalty": 10,
+        "words": [
+          "status update",
+          "standup notes",
+          "fill out form",
+          "timesheet",
+          "screenshot",
+          "OKR review",
+          "retro doc"
+        ]
+      }
+    }
+  },
+  "safety": {
+    "whitelist": [
+      "党建",
+      "党务",
+      "党委",
+      "党支部",
+      "党组织",
+      "党办",
+      "党工团",
+      "党员",
+      "党费",
+      "入党",
+      "党章",
+      "党性",
+      "党龄",
+      "党员发展",
+      "入党积极分子",
+      "预备党员",
+      "组织关系",
+      "三会一课",
+      "主题党日",
+      "民主生活会",
+      "组织生活",
+      "为人民服务",
+      "组织建设",
+      "思想建设",
+      "政治站位",
+      "核心价值观",
+      "指导思想",
+      "纲领",
+      "政治理论",
+      "思想政治",
+      "路线方针政策",
+      "作风建设",
+      "政治学习",
+      "意识形态",
+      "理论武装",
+      "政治觉悟",
+      "思想觉悟",
+      "纪检",
+      "监察",
+      "纪律检查",
+      "廉政",
+      "廉洁",
+      "巡视",
+      "巡察",
+      "述职述廉",
+      "反腐",
+      "政工",
+      "上传下达",
+      "领导干部",
+      "干部管理",
+      "审计",
+      "合规",
+      "内控",
+      "安全生产",
+      "保密",
+      "保密协议",
+      "保密工作",
+      "文电",
+      "公文",
+      "组织部",
+      "宣传部",
+      "统战部",
+      "纪委"
+    ],
+    "jobTitles": [
+      "党建",
+      "纪检",
+      "政工",
+      "党委",
+      "党务",
+      "组织部",
+      "宣传部",
+      "统战部",
+      "纪委",
+      "监察",
+      "政治指导",
+      "党支部",
+      "党办",
+      "廉政",
+      "巡察"
+    ]
+  }
+}

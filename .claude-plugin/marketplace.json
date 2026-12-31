@@ -1,0 +1,91 @@
+{
+  "name": "skill-node",
+  "owner": {
+    "name": "SkillNode",
+    "url": "https://github.com/skill-node"
+  },
+  "metadata": {
+    "description": "SkillNode Open-Source Agent Skills — 职场效率、人才招聘、个人成长与教练对话技能库",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "skillnode-all",
+      "description": "SkillNode 全部开源职场与个人成长 Agent Skills 合集",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/job-scanner",
+        "./skills/resume-compare",
+        "./skills/structured-interview",
+        "./skills/skillnode-annual-plan",
+        "./skills/skillnode-annual-review",
+        "./skills/skillnode-promotion-defense",
+        "./skills/coach-k"
+      ]
+    },
+    {
+      "name": "job-scanner",
+      "description": "基于《Bullshit Jobs》理论分析 JD、周报与会议纪要中的无效流程与黑话，输出离线 HTML 诊断报告。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/job-scanner"
+      ]
+    },
+    {
+      "name": "resume-compare",
+      "description": "按同一岗位要求对比多位候选人简历，给出可追溯证据、关键差异与面试核实清单（离线 HTML 报告）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/resume-compare"
+      ]
+    },
+    {
+      "name": "structured-interview",
+      "description": "围绕岗位胜任力生成结构化面试题纲、追问链、评分锚点与候选人评估报告（离线 HTML 报告）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/structured-interview"
+      ]
+    },
+    {
+      "name": "skillnode-annual-plan",
+      "description": "将零散想法转化为可落地年度目标、关键战役、季度节奏与反脆弱执行系统（离线 HTML 报告）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skillnode-annual-plan"
+      ]
+    },
+    {
+      "name": "skillnode-annual-review",
+      "description": "对周报/OKR 做 A/B/C/D 四级证据分级，隔离个人主导与团队总量，生成年报风离线 HTML 与自评底稿。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skillnode-annual-review"
+      ]
+    },
+    {
+      "name": "skillnode-promotion-defense",
+      "description": "对齐职级标准与企业文化导向，提炼贡献证明矩阵、漏洞排查与评委 3 层压力追问演练卡（离线 HTML）。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skillnode-promotion-defense"
+      ]
+    },
+    {
+      "name": "coach-k",
+      "description": "融合 ICF / GROW / 盖洛普优势 / NLP 的专业教练系统，支持「被教练」「18 场景演练场」「对话复盘」三种模式。",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/coach-k"
+      ]
+    }
+  ]
+}

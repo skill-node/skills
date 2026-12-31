@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{REPORT_TITLE}}</title>
+<style>
+{{INLINE_REPORT_CSS}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand-lockup" href="#top" aria-label="SkillNode 个人年度工作规划">
+      <svg class="brand-primary" viewBox="4 8 182.46 48" role="img" aria-label="SkillNode">
+        <path d="M14 46H24C26.2091 46 28 44.2091 28 42V22C28 19.7909 29.7909 18 32 18H42" stroke="#244C40" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+        <circle cx="14" cy="46" r="4.5" fill="#244C40"/>
+        <circle cx="42" cy="18" r="4.5" fill="#C68A58"/>
+        <circle cx="14" cy="18" r="3" stroke="#244C40" stroke-width="2" fill="none"/>
+        <circle cx="42" cy="46" r="3" stroke="#244C40" stroke-width="2" fill="none"/>
+        <g fill="#244C40" aria-label="SkillNode">
+          <path d="M681 -22C1043 -22 1256 153 1256 424C1256 674 1062 802 811 860L676 893C550 923 438 970 438 1081C438 1181 526 1253 682 1253C835 1253 930 1184 941 1065H1236C1231 1327 1015 1510 685 1510C361 1510 125 1330 125 1061C125 844 276 717 528 656L692 615C854 575 949 528 949 426C949 313 841 236 678 236C513 236 392 311 382 462H85C94 145 323 -22 681 -22Z" transform="translate(58.0000 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M128 0H428V359L514 456L826 0H1179L740 633L1158 1118H811L445 688H428V1490H128Z" transform="translate(75.0042 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M128 0H428V1118H128ZM278 1264C368 1264 443 1332 443 1418C443 1503 368 1572 278 1572C187 1572 113 1503 113 1418C113 1332 187 1264 278 1264Z" transform="translate(89.9913 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M428 1490H128V0H428Z" transform="translate(96.6332 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M428 1490H128V0H428Z" transform="translate(103.2751 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M135 0H447V685C447 773 438 933 427 1113C519 927 574 818 657 684L1085 0H1426V1490H1114V775C1114 677 1122 517 1133 371C1068 526 1005 639 946 736L475 1490H135Z" transform="translate(109.9170 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M628 -22C964 -22 1175 210 1175 554C1175 900 964 1132 628 1132C291 1132 81 900 81 554C81 210 291 -22 628 -22ZM628 214C468 214 387 360 387 555C387 753 468 896 628 896C788 896 870 752 870 555C870 360 788 214 628 214Z" transform="translate(129.8216 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M537 -19C719 -19 812 89 853 179H868V0H1163V1490H863V930H853C813 1019 725 1132 535 1132C287 1132 81 939 81 557C81 185 279 -19 537 -19ZM629 222C473 222 389 361 389 558C389 754 471 892 629 892C783 892 869 761 869 558C869 356 782 222 629 222Z" transform="translate(145.7052 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M633 -22C893 -22 1071 99 1126 285L854 336C822 250 743 204 638 204C487 204 385 298 378 481H1143V565C1143 947 910 1132 618 1132C291 1132 81 898 81 553C81 200 291 -22 633 -22ZM380 669C392 807 478 906 621 906C760 906 839 815 854 669Z" transform="translate(162.0502 41) scale(0.0131836 -0.0131836)"/>
+        </g>
+      </svg>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="edition">个人年度工作规划 · {{PLAN_YEAR}}</span>
+    </a>
+    <nav class="nav-links" aria-label="报告章节导航">
+      <a href="#roadmap">全年节奏</a>
+      <a href="#matrix">重点与验收</a>
+      <a href="#q1">开年行动</a>
+      <a href="#boundaries">依赖与不做清单</a>
+      <a href="#alignment">体检与主管对齐</a>
+      <a href="#closing">年度寄语</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="btn" id="copy-md">复制目标底稿</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">打印 / 导出 PDF</button>
+    </div>
+  </div>
+</header>
+
+<main class="page" id="top">
+  <section class="hero" aria-label="年度规划总览">
+    <div class="hero-watermark" aria-hidden="true">{{PLAN_YEAR}}</div>
+    <div class="hero-kicker"><span>{{EDITION_BADGE}}</span> PERSONAL ANNUAL WORK PLAN</div>
+    <h1>{{HERO_HEADLINE}}</h1>
+    <p class="hero-sub">{{HERO_SUMMARY}}</p>
+    <div class="hero-meta">{{HERO_META_ITEMS}}</div>
+    <div class="kpi-strip">{{HERO_KPI_CARDS}}</div>
+  </section>
+
+  <section class="section" id="roadmap">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">01</span><h2>全年节奏总览与目标就绪度体检</h2></div>
+      <span class="sec-desc">直观呈现四个季度的推进节拍、阶段复核点与当前准备状态</span>
+    </div>
+    <div class="grid-2">
+      <div class="panel">{{QUARTER_ROADMAP_PANEL}}</div>
+      <div class="panel">{{READINESS_PANEL}}</div>
+    </div>
+  </section>
+
+  <section class="section" id="matrix">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">02</span><h2>年度头等重点与可验收标准矩阵</h2></div>
+      <span class="sec-desc">每项重点均写清交付物与验收口径；缺少历史数据的项绝不拍脑袋编数字</span>
+    </div>
+    <div class="filter-bar" role="group" aria-label="按就绪度筛选">{{MATRIX_FILTER_CHIPS}}</div>
+    <div class="table-wrap" tabindex="0" aria-label="年度头等重点与验收标准表">
+      <table>
+        <thead>
+          <tr><th>编号 / 重点方向</th><th>具体交付物与验收标准</th><th>就绪度</th><th>阶段复核点</th><th>规划依据</th></tr>
+        </thead>
+        <tbody id="matrix-body">{{MATRIX_ROWS}}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="q1">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">03</span><h2>第一季度（Q1）开年落地行动</h2></div>
+      <span class="sec-desc">把全年蓝图落回开年头 90 天，明确开年先拿下的首个可验收成果</span>
+    </div>
+    <div class="bento">{{Q1_ACTION_CARDS}}</div>
+    <div class="routine-strip">{{ROUTINE_BASELINE_STRIP}}</div>
+  </section>
+
+  <section class="section" id="boundaries">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">04</span><h2>跨部门资源依赖与「今年明确不做清单」</h2></div>
+      <span class="sec-desc">提前暴露协作卡点，用有理有据的减法保护核心精力</span>
+    </div>
+    <div class="split-grid">
+      <div class="panel">
+        <h3>跨部门依赖与备选应对方案</h3>
+        <p class="panel-sub">提前明确需要谁配合、何时敲定以及遇到阻塞时的应对方式</p>
+        <ul class="dep-list">{{DEPENDENCY_ITEMS}}</ul>
+      </div>
+      <div class="notdoing-card">
+        <h3>今年明确不做清单（主动减法）</h3>
+        <p class="panel-sub">写清暂缓或拒绝的低回报事项，避免日常消耗吞噬头等重点</p>
+        <ul class="notdoing-list">{{NOTDOING_ITEMS}}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="alignment">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">05</span><h2>可行性压力体检与主管 1-on-1 对齐清单</h2></div>
+      <span class="sec-desc">正式提交年度目标前，建议带着右侧问题清单与直属主管敲定口径</span>
+    </div>
+    <div class="split-grid">
+      <div>{{FEASIBILITY_DIAGNOSIS}}</div>
+      <div>
+        <ul class="align-list">{{ALIGNMENT_QUESTIONS}}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="draft">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">06</span><h2>可直接粘贴的绩效与目标系统底稿</h2></div>
+      <span class="sec-desc">兼顾传统年度计划表与常见目标管理系统，点击顶部按钮可一键复制</span>
+    </div>
+    <details class="draft">
+      <summary>展开 / 收起：结构化年度目标 Markdown 底稿</summary>
+      <div class="draft-body" id="md-source">{{MARKDOWN_DRAFT}}</div>
+    </details>
+  </section>
+
+  <section class="closing-mantra" id="closing" aria-label="年度价值升华与收尾寄语">
+    <div class="closing-kicker">{{PLAN_YEAR}} ANNUAL THEME · 年度价值升华</div>
+    <h2 class="closing-slogan">{{CLOSING_SLOGAN}}</h2>
+    <div class="keyword-strip">{{CLOSING_KEYWORDS}}</div>
+    <div class="closing-note">
+      <span>{{CLOSING_NOTE}}</span>
+      <span class="closing-sign">{{PLAN_YEAR}} · 笃行致远</span>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <span>SkillNode · 个人年度工作规划（v1.0.0）</span>
+    <span>离线单文件 · 零外部依赖 · 支持 A4 打印与黑白可读</span>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  const chips = document.querySelectorAll('.chip');
+  const rows = document.querySelectorAll('#matrix-body tr');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const f = chip.getAttribute('data-filter');
+      chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+      rows.forEach(r => {
+        r.style.display = (f === 'all' || r.getAttribute('data-status') === f) ? '' : 'none';
+      });
+    });
+  });
+  const copyBtn = document.getElementById('copy-md');
+  const toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const text = document.getElementById('md-source').textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('已复制年度目标 Markdown 底稿');
+      } catch (e) {
+        const d = document.querySelector('details.draft');
+        if (d) d.open = true;
+        showToast('已展开文末底稿，请手动复制');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

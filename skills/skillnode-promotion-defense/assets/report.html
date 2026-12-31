@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{REPORT_TITLE}}</title>
+<style>
+{{INLINE_REPORT_CSS}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand-lockup" href="#top" aria-label="SkillNode 晋升答辩与述职准备">
+      <svg class="brand-primary" viewBox="4 8 182.46 48" role="img" aria-label="SkillNode">
+        <path d="M14 46H24C26.2091 46 28 44.2091 28 42V22C28 19.7909 29.7909 18 32 18H42" stroke="#1E2246" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+        <circle cx="14" cy="46" r="4.5" fill="#1E2246"/>
+        <circle cx="42" cy="18" r="4.5" fill="#B7791F"/>
+        <circle cx="14" cy="18" r="3" stroke="#1E2246" stroke-width="2" fill="none"/>
+        <circle cx="42" cy="46" r="3" stroke="#1E2246" stroke-width="2" fill="none"/>
+        <g fill="#1E2246" aria-label="SkillNode">
+          <path d="M681 -22C1043 -22 1256 153 1256 424C1256 674 1062 802 811 860L676 893C550 923 438 970 438 1081C438 1181 526 1253 682 1253C835 1253 930 1184 941 1065H1236C1231 1327 1015 1510 685 1510C361 1510 125 1330 125 1061C125 844 276 717 528 656L692 615C854 575 949 528 949 426C949 313 841 236 678 236C513 236 392 311 382 462H85C94 145 323 -22 681 -22Z" transform="translate(58.0000 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M128 0H428V359L514 456L826 0H1179L740 633L1158 1118H811L445 688H428V1490H128Z" transform="translate(75.0042 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M128 0H428V1118H128ZM278 1264C368 1264 443 1332 443 1418C443 1503 368 1572 278 1572C187 1572 113 1503 113 1418C113 1332 187 1264 278 1264Z" transform="translate(89.9913 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M428 1490H128V0H428Z" transform="translate(96.6332 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M428 1490H128V0H428Z" transform="translate(103.2751 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M135 0H447V685C447 773 438 933 427 1113C519 927 574 818 657 684L1085 0H1426V1490H1114V775C1114 677 1122 517 1133 371C1068 526 1005 639 946 736L475 1490H135Z" transform="translate(109.9170 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M628 -22C964 -22 1175 210 1175 554C1175 900 964 1132 628 1132C291 1132 81 900 81 554C81 210 291 -22 628 -22ZM628 214C468 214 387 360 387 555C387 753 468 896 628 896C788 896 870 752 870 555C870 360 788 214 628 214Z" transform="translate(129.8216 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M537 -19C719 -19 812 89 853 179H868V0H1163V1490H863V930H853C813 1019 725 1132 535 1132C287 1132 81 939 81 557C81 185 279 -19 537 -19ZM629 222C473 222 389 361 389 558C389 754 471 892 629 892C783 892 869 761 869 558C869 356 782 222 629 222Z" transform="translate(145.7052 41) scale(0.0131836 -0.0131836)"/>
+          <path d="M633 -22C893 -22 1071 99 1126 285L854 336C822 250 743 204 638 204C487 204 385 298 378 481H1143V565C1143 947 910 1132 618 1132C291 1132 81 898 81 553C81 200 291 -22 633 -22ZM380 669C392 807 478 906 621 906C760 906 839 815 854 669Z" transform="translate(162.0502 41) scale(0.0131836 -0.0131836)"/>
+        </g>
+      </svg>
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="edition">晋升答辩与述职准备 · {{SCENE_SHORT}}</span>
+    </a>
+    <nav class="nav-links" aria-label="备战章节导航">
+      <a href="#sec-00">总览</a>
+      <a href="#sec-01">文化与导向映射</a>
+      <a href="#sec-02">职级证明矩阵</a>
+      <a href="#sec-03">漏洞排查</a>
+      <a href="#sec-04">评委追问演练</a>
+      <a href="#sec-05">陈述结构与补料</a>
+      <a href="#sec-06">底稿</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="btn" id="copy-md">复制述职与 Q&amp;A 底稿</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">打印 / 导出 PDF</button>
+    </div>
+  </div>
+</header>
+
+<main class="deck" id="top">
+
+  <!-- 00: Executive Overview & Readiness -->
+  <section class="slide-card" id="sec-00" aria-label="过会就绪度与核心业绩总览">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">00</span> 过会总览 · 业绩与就绪度</div>
+          <h1 class="cover-headline">{{COVER_HEADLINE}}</h1>
+          <p class="cover-lead">{{COVER_SUMMARY}}</p>
+        </div>
+      </div>
+
+      <div class="cover-grid">
+        <div>
+          <div class="meta-pills">{{COVER_META_PILLS}}</div>
+          <div class="kpi-grid">{{COVER_KPI_TILES}}</div>
+          {{COVER_NOTICE_BANNER}}
+        </div>
+        <div class="readiness-box">
+          <h3>过会维度就绪度诊断</h3>
+          <p class="readiness-sub">{{BENCHMARK_NOTE}}</p>
+          <div class="svg-wrap">{{READINESS_SVG}}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01: Culture / Leadership / Direction Value Mapping -->
+  <section class="slide-card" id="sec-01" aria-label="企业文化与工作导向价值映射">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">01</span> 文化与导向映射</div>
+          <h2 class="slide-title">{{CULTURE_ACTION_TITLE}}</h2>
+          <p class="slide-subtitle">{{CULTURE_SUBTITLE}}</p>
+        </div>
+      </div>
+      <div class="culture-grid">{{CULTURE_CARDS}}</div>
+    </div>
+  </section>
+
+  <!-- 02: Target Level Proof Matrix -->
+  <section class="slide-card" id="sec-02" aria-label="目标职级贡献证明矩阵">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">02</span> 目标职级证明矩阵</div>
+          <h2 class="slide-title">{{MATRIX_ACTION_TITLE}}</h2>
+          <p class="slide-subtitle">{{MATRIX_SUBTITLE}}</p>
+        </div>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按论证层级筛选">{{MATRIX_FILTER_CHIPS}}</div>
+      <div class="table-wrap" tabindex="0" aria-label="目标职级贡献证明矩阵表">
+        <table>
+          <thead>
+            <tr>
+              <th>项目与评估维度</th>
+              <th>论证层级与个人归属</th>
+              <th>核心事实与可验证结果</th>
+              <th>原文出处</th>
+              <th>上台呈现建议</th>
+            </tr>
+          </thead>
+          <tbody id="matrix-body">{{MATRIX_ROWS}}</tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03: Vulnerability & Pitfall Audit -->
+  <section class="slide-card prep-card" id="sec-03" aria-label="论证漏洞与易踩坑排查">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">03</span> 论证漏洞排查</div>
+          <h2 class="slide-title">{{VULN_ACTION_TITLE}}</h2>
+          <p class="slide-subtitle">{{VULN_SUBTITLE}}</p>
+        </div>
+      </div>
+      <div class="vuln-grid">{{VULN_CARDS}}</div>
+    </div>
+  </section>
+
+  <!-- 04: 3-Layer Panel Pressure Q&A Cards -->
+  <section class="slide-card prep-card" id="sec-04" aria-label="评委三层压力追问演练">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">04</span> 评委三层追问演练</div>
+          <h2 class="slide-title">{{QA_ACTION_TITLE}}</h2>
+          <p class="slide-subtitle">{{QA_SUBTITLE}}</p>
+        </div>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按追问层级筛选">{{QA_FILTER_CHIPS}}</div>
+      <div class="qa-list" id="qa-list">{{QA_CARDS}}</div>
+    </div>
+  </section>
+
+  <!-- 05: Timed Presentation Structure & Pre-Defense Checklist -->
+  <section class="slide-card" id="sec-05" aria-label="限时陈述结构与会前补料清单">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">05</span> 陈述结构与会前补料</div>
+          <h2 class="slide-title">{{STRUCTURE_ACTION_TITLE}}</h2>
+          <p class="slide-subtitle">{{STRUCTURE_SUBTITLE}}</p>
+        </div>
+      </div>
+      <div class="svg-wrap">{{TIMELINE_SVG}}</div>
+      <div class="structure-grid">
+        <div>
+          <div class="outline-list">{{OUTLINE_ITEMS}}</div>
+          {{APPENDIX_NOTE}}
+        </div>
+        <aside class="checklist-panel" aria-label="会前补料核对清单">
+          <h3>会前 48 小时补料核对清单</h3>
+          <ul class="check-list">{{CHECKLIST_ITEMS}}</ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06: Copyable Markdown Draft & Closing Card -->
+  <section class="slide-card prep-card" id="sec-06" aria-label="述职提纲底稿与临场定心卡">
+    <div class="slide-body">
+      <div class="slide-head">
+        <div class="slide-head-left">
+          <div class="slide-kicker"><span class="slide-idx">06</span> 述职与问答底稿</div>
+          <h2 class="slide-title">一键复用 Markdown 述职提纲与 Q&amp;A 演练底稿</h2>
+          <p class="slide-subtitle">点击展开或使用页面顶部「复制述职与 Q&amp;A 底稿」按钮，直接贴入个人演练文档或汇报备注</p>
+        </div>
+      </div>
+
+      <details class="md-box" id="md-details">
+        <summary>展开 / 收起结构化 Markdown 述职提纲与评委 Q&amp;A 底稿</summary>
+        <pre id="md-draft">{{MARKDOWN_DRAFT}}</pre>
+      </details>
+
+      <div class="closing-card">
+        <div class="closing-keywords">{{CLOSING_KEYWORDS}}</div>
+        <h3 class="closing-title">{{CLOSING_HEADLINE}}</h3>
+        <p class="closing-note">{{CLOSING_NOTE}}</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-meta">
+    SkillNode · 晋升答辩与述职准备（v1.0.0） · 本地离线生成，所有数据口径与最终陈述由本人核对确认
+  </footer>
+</main>
+
+<script>
+(function () {
+  function bindFilter(groupSelector, itemSelector, attr) {
+    var chips = document.querySelectorAll(groupSelector);
+    var items = document.querySelectorAll(itemSelector);
+    chips.forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        chips.forEach(function (c) { c.classList.remove("active"); });
+        chip.classList.add("active");
+        var val = chip.getAttribute("data-filter");
+        items.forEach(function (el) {
+          if (val === "all" || el.getAttribute(attr) === val) {
+            el.classList.remove("hidden");
+          } else {
+            el.classList.add("hidden");
+          }
+        });
+      });
+    });
+  }
+  bindFilter("#sec-02 .chip", "#matrix-body tr", "data-tier");
+  bindFilter("#sec-04 .chip", "#qa-list .qa-card", "data-layer");
+
+  var copyBtn = document.getElementById("copy-md");
+  var mdPre = document.getElementById("md-draft");
+  var mdDetails = document.getElementById("md-details");
+  if (copyBtn && mdPre) {
+    copyBtn.addEventListener("click", function () {
+      var text = mdPre.textContent || "";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          var orig = copyBtn.textContent;
+          copyBtn.textContent = "已复制底稿";
+          setTimeout(function () { copyBtn.textContent = orig; }, 1800);
+        }).catch(function () {
+          if (mdDetails) mdDetails.open = true;
+        });
+      } else {
+        if (mdDetails) mdDetails.open = true;
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

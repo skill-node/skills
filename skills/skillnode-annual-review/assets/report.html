@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{REPORT_TITLE}}</title>
+<style>
+{{INLINE_REPORT_CSS}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="edition"><span class="edition-dot" aria-hidden="true"></span>ANNUAL REVIEW · {{REVIEW_YEAR}} EDITION</div>
+    <nav class="nav-links" aria-label="报告章节导航">
+      <a href="#overview">节奏与含金量</a>
+      <a href="#highlights">核心战役</a>
+      <a href="#ledger">证据账本</a>
+      <a href="#goals">目标反思</a>
+      <a href="#risks">冲突与补料</a>
+      <a href="#next">明年押注</a>
+    </nav>
+    <div class="actions">
+      <button type="button" class="btn" id="copy-md">复制自评底稿</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">打印 / 导出 PDF</button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <section class="hero" aria-label="年度总览">
+    <div class="hero-watermark" aria-hidden="true">{{REVIEW_YEAR}}</div>
+    <div class="hero-kicker"><span>{{EDITION_BADGE}}</span> PERSONAL EVIDENCE REPORT</div>
+    <h1>{{HERO_HEADLINE}}</h1>
+    <p class="hero-sub">{{HERO_SUMMARY}}</p>
+    <div class="hero-meta">{{HERO_META_ITEMS}}</div>
+    <div class="kpi-strip">{{HERO_KPI_CARDS}}</div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">01</span><h2>全年节奏与证据含金量体检</h2></div>
+      <span class="sec-desc">基于原始材料时间戳与 A/B/C/D 证据分级规则汇总</span>
+    </div>
+    <div class="grid-2">
+      <div class="panel">{{QUARTER_COVERAGE_PANEL}}</div>
+      <div class="panel">{{EVIDENCE_COMPOSITION_PANEL}}</div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">02</span><h2>年度核心战役</h2></div>
+      <span class="sec-desc">优先收录本人主导且具备原文证据支撑的高价值成果</span>
+    </div>
+    <div class="bento">{{HIGHLIGHT_CARDS}}</div>
+  </section>
+
+  <section class="section" id="ledger">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">03</span><h2>全量分级证据账本</h2></div>
+      <span class="sec-desc">逐条保留原文短引；关闭脚本时亦完整显示全部记录</span>
+    </div>
+    <div class="filter-bar" role="group" aria-label="证据筛选">{{LEDGER_FILTER_CHIPS}}</div>
+    <div class="table-wrap" tabindex="0" aria-label="个人年度证据账本明细表">
+      <table>
+        <thead>
+          <tr><th>编号 / 季度</th><th>工作事项与可核对结果</th><th>证据等级</th><th>归属边界</th><th>原文出处</th></tr>
+        </thead>
+        <tbody id="ledger-body">{{LEDGER_ROWS}}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="goals">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">04</span><h2>年初目标对照与偏差根因反思</h2></div>
+      <span class="sec-desc">{{GOAL_SECTION_DESC}}</span>
+    </div>
+    <div class="table-wrap" tabindex="0" aria-label="目标达成对照表">
+      <table>
+        <thead>
+          <tr><th>目标 / 主线</th><th>达成状态</th><th>事实依据</th><th>偏差归因与反思</th></tr>
+        </thead>
+        <tbody>{{GOAL_ROWS}}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="risks">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">05</span><h2>口径冲突、盲区与提交前补料清单</h2></div>
+      <span class="sec-desc">在正式提交绩效自评前，建议优先完成以下核对与补料</span>
+    </div>
+    <div class="risk-grid">
+      <div>{{CONFLICT_AND_WEAK_CLAIMS}}</div>
+      <div><ul class="gap-list">{{GAP_QUESTIONS}}</ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="next">
+    <div class="sec-head">
+      <div class="sec-title-wrap"><span class="sec-num">06</span><h2>明年聚焦押注</h2></div>
+      <span class="sec-desc">至多 3 项高杠杆动作，附 Q1 首个可验证里程碑</span>
+    </div>
+    <div class="bets">{{FOCUS_BET_CARDS}}</div>
+    <details class="draft">
+      <summary>展开查看 / 手动复制：结构化自评 Markdown 底稿</summary>
+      <div class="draft-body" id="md-source">{{MARKDOWN_DRAFT}}</div>
+    </details>
+  </section>
+
+  <footer class="colophon">
+    <span>SkillNode · 个人年度总结（v1.0.0）</span>
+    <span>离线单文件 · 零外部依赖 · 支持 A4 打印与黑白可读</span>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  const chips = document.querySelectorAll('.chip');
+  const rows = document.querySelectorAll('#ledger-body tr');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      const f = chip.getAttribute('data-filter');
+      chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+      rows.forEach(r => {
+        r.style.display = (f === 'all' || r.getAttribute('data-grade') === f) ? '' : 'none';
+      });
+    });
+  });
+  const copyBtn = document.getElementById('copy-md');
+  const toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const text = document.getElementById('md-source').textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('已复制自评 Markdown 底稿');
+      } catch (e) {
+        const d = document.querySelector('details.draft');
+        if (d) d.open = true;
+        showToast('已展开文末底稿，请手动复制');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

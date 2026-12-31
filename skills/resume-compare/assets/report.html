@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{REPORT_TITLE}}</title><style>{{REPORT_CSS}}</style></head>
+<body class="swiss-precision {{LAYOUT_CLASS}}"><a class="skip" href="#main">跳到报告正文</a><div class="report-shell">
+<header class="masthead"><a class="wordmark" href="#summary">SkillNode<span class="brand-mark" aria-hidden="true"></span></a><span class="masthead-type">招聘分析与面试准备</span><div class="reader-tools"><a href="#sources">范围说明</a><button type="button" hidden id="print-button">打印 / 保存 PDF</button><noscript>可使用浏览器打印</noscript></div></header>
+<main id="main" tabindex="-1"><section id="summary" class="opening">
+<header class="cover"><div class="cover-title"><p class="brand">候选人对比报告</p><h1>{{REPORT_HEADING}}</h1><p class="subtitle">{{ROLE_AND_PURPOSE}}</p></div><div class="meta">{{META_ITEMS}}</div></header>
+<div class="opening-grid"><div class="report-facts"><dl class="counts"><div><dt>候选人</dt><dd>{{CANDIDATE_COUNT}}</dd></div><div><dt>岗位要求</dt><dd>{{CRITERIA_COUNT}}</dd></div><div><dt>专业洞察</dt><dd>{{INSIGHT_COUNT}}</dd></div></dl><div class="scope">{{SCOPE_AND_LIMITS}}</div></div><div class="key-finding"><h2>管理者速览</h2><p class="decision">{{SUMMARY}}</p></div></div>
+{{CANDIDATE_PROFILES}}<div class="priority-block"><h3>优先核实</h3>{{SUMMARY_ACTIONS}}</div></section>
+<nav id="contents" class="contents" aria-label="报告目录"><a href="#summary">速览</a><a href="#standards">岗位情境</a><a href="#comparison">证据对照</a><a href="#insights">专业洞察</a><a href="#questions">面试准备</a><a href="#evidence">证据附录</a></nav>
+<section id="standards"><header class="section-heading"><span class="chapter">01 / 情境</span><h2>岗位与业务情境</h2></header><div class="context-body">{{COMPANY_CONTEXT}}<h3>本次比较的岗位要求</h3>{{JOB_CRITERIA}}</div></section>
+<section id="comparison"><header class="section-heading"><span class="chapter">02 / 对照</span><h2>证据对照与专业洞察</h2><a class="back-link" href="#contents">返回目录</a></header>
+<div class="overview-heading"><h3>岗位证据概览</h3><p>只概览材料支持情况，不代表实际能力等级或录用建议。</p></div>{{COMPARISON_OVERVIEW}}
+<ul class="status-legend" aria-label="五种证据状态"><li><span class="badge"><span class="status-symbol" aria-hidden="true">■</span>有材料支持</span></li><li><span class="badge indicated"><span class="status-symbol" aria-hidden="true">◇</span>有线索，待核实</span></li><li><span class="badge missing"><span class="status-symbol" aria-hidden="true">—</span>材料未体现</span></li><li><span class="badge not-met"><span class="status-symbol" aria-hidden="true">×</span>材料显示不符</span></li><li><span class="badge conflict"><span class="status-symbol" aria-hidden="true">!</span>信息冲突</span></li></ul>
+<p class="legend">{{STATE_EXPLANATION}}</p>
+<h3 class="detail-heading">完整证据对照</h3>{{COMPARISON_CONTENT}}</section>
+<section id="insights"><header class="section-heading"><span class="chapter">03 / 洞察</span><h2>专业洞察</h2><a class="back-link" href="#contents">返回目录</a></header>{{KEY_DIFFERENCES}}</section>
+<section id="questions"><header class="section-heading"><span class="chapter">04 / 面试</span><h2>下一轮面试应深入什么</h2><a class="back-link" href="#contents">返回目录</a></header>{{INTERVIEW_QUESTIONS}}</section>
+<section id="evidence"><header class="section-heading"><span class="chapter">05 / 附录</span><h2>回到原始证据</h2><a class="back-link" href="#contents">返回目录</a></header>{{EVIDENCE_DETAILS}}</section>
+<section id="sources"><header class="section-heading"><span class="chapter">06 / 来源</span><h2>来源与分析范围</h2><a class="back-link" href="#contents">返回目录</a></header><div class="sources-body">{{SOURCE_INDEX}}{{REMAINING_LIMITS}}</div></section>
+<footer class="report-end">{{REPORT_FOOTER}}<a class="back-link" href="#summary">回到速览</a></footer></main></div>
+<script>const printButton=document.getElementById('print-button');printButton.hidden=false;printButton.addEventListener('click',()=>window.print());</script></body></html>
