@@ -5,7 +5,7 @@
     "url": "https://github.com/skill-node"
   },
   "metadata": {
-    "description": "SkillNode Open-Source Agent Skills — 职场效率、人才招聘、个人成长与教练对话技能库",
+    "description": "SkillNode Open-Source Agent Skills — 职场效率、人才招聘、年度复盘与晋升答辩技能库",
     "version": "1.0.0"
   },
   "plugins": [
@@ -20,8 +20,7 @@
         "./skills/structured-interview",
         "./skills/skillnode-annual-plan",
         "./skills/skillnode-annual-review",
-        "./skills/skillnode-promotion-defense",
-        "./skills/coach-k"
+        "./skills/skillnode-promotion-defense"
       ]
     },
     {
@@ -76,15 +75,6 @@
       "strict": false,
       "skills": [
         "./skills/skillnode-promotion-defense"
-      ]
-    },
-    {
-      "name": "coach-k",
-      "description": "融合 ICF / GROW / 盖洛普优势 / NLP 的专业教练系统，支持「被教练」「18 场景演练场」「对话复盘」三种模式。",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/coach-k"
       ]
     }
   ]

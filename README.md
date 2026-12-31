@@ -1,14 +1,14 @@
 # SkillNode Skills
 
-**SkillNode 官方开源 Agent Skills 集合** —— 面向职场决策、招聘面试、年度复盘、晋升答辩与专业教练对话的高质量开放技能库。
+**SkillNode 官方开源 Agent Skills 集合** —— 面向职场决策、招聘面试、年度复盘与晋升答辩的高质量开放技能库。
 
-所有 Skill 均为纯 Markdown / 标准脚本封装，**无需任何第三方 API Key**，支持一键远程安装，也欢迎 Fork 按需定制。
+所有 Skill 均为纯 Markdown / 标准脚本封装，**无需任何第三方 API Key**，支持远程一键安装，也欢迎 Fork 按需定制。
 
 ---
 
 ## 快速安装（远程一键使用）
 
-### 方式一：跨宿主通用安装（推荐 · Claude Code / Codex / Cursor / Antigravity / OpenCode 等）
+### 方式一：命令行一键安装（Claude Code / Codex / Antigravity / WorkBuddy 等）
 
 ```bash
 # 安装全部 Skill
@@ -21,7 +21,6 @@ npx skills add skill-node/skills --skill structured-interview  # 结构化面试
 npx skills add skill-node/skills --skill skillnode-annual-plan  # 个人年度计划与目标制定
 npx skills add skill-node/skills --skill skillnode-annual-review  # 个人年度总结 · 工作总结与复盘报告
 npx skills add skill-node/skills --skill skillnode-promotion-defense  # 晋升答辩与述职准备
-npx skills add skill-node/skills --skill coach-k  # Coach K · 专业教练对话
 ```
 
 ### 方式二：Claude Code 插件市场
@@ -35,17 +34,17 @@ npx skills add skill-node/skills --skill coach-k  # Coach K · 专业教练对�
 
 也可以只安装单个技能，例如：`/plugin install job-scanner@skill-node`。
 
-### 方式三：Fork / 手动安装
+### 方式三：WorkBuddy / 千问办公 / 豆包工作 / Fork 手动使用
 
-1. 点击右上角 **Fork** 或直接克隆仓库：
+1. 点击右上角 **Fork** 或克隆仓库：
    ```bash
    git clone https://github.com/skill-node/skills.git
    ```
-2. 将 `skills/<skill-name>` 复制或软链接到你的宿主技能目录（例如 `~/.claude/skills/`、`~/.agents/skills/` 或项目内的 `.claude/skills/`）。
+2. 将 `skills/<skill-name>` 目录直接导入到 **WorkBuddy**、**千问办公**、**豆包工作**，或复制/软链接到你的本地宿主技能目录（如 `~/.claude/skills/`、`~/.agents/skills/`）。
 
 ---
 
-## 技能目录（7 款）
+## 技能目录（6 款）
 
 | 技能 | 分类 | 简介 | 版本 | 源码 |
 | --- | --- | --- | --- | --- |
@@ -55,7 +54,6 @@ npx skills add skill-node/skills --skill coach-k  # Coach K · 专业教练对�
 | **个人年度计划与目标制定**<br>`skillnode-annual-plan` | 个人成长 | 将零散想法转化为可落地年度目标、关键战役、季度节奏与反脆弱执行系统（离线 HTML 报告）。 | `v1.0.0` | [SKILL.md](skills/skillnode-annual-plan/SKILL.md) |
 | **个人年度总结 · 工作总结与复盘报告**<br>`skillnode-annual-review` | 个人成长 | 对周报/OKR 做 A/B/C/D 四级证据分级，隔离个人主导与团队总量，生成年报风离线 HTML 与自评底稿。 | `v1.0.0` | [SKILL.md](skills/skillnode-annual-review/SKILL.md) |
 | **晋升答辩与述职准备**<br>`skillnode-promotion-defense` | 个人成长 | 对齐职级标准与企业文化导向，提炼贡献证明矩阵、漏洞排查与评委 3 层压力追问演练卡（离线 HTML）。 | `v1.0.0` | [SKILL.md](skills/skillnode-promotion-defense/SKILL.md) |
-| **Coach K · 专业教练对话**<br>`coach-k` | 教练与沟通 | 融合 ICF / GROW / 盖洛普优势 / NLP 的专业教练系统，支持「被教练」「18 场景演练场」「对话复盘」三种模式。 | `v1.0.0` | [SKILL.md](skills/coach-k/SKILL.md) |
 
 ---
 
